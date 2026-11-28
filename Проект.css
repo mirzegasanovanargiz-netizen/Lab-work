@@ -1,0 +1,144 @@
+/* Базовый сброс и переменные цветов */
+:root {
+  --bg-mint: #9ef5b9;       /* Мятный фон */
+  --dark-green: #1e3b24;    /* Темно-зеленый для текста и кнопок */
+  --dark-green-hover: #142918;
+  --text-light: #ffffff;
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: 'Inter', sans-serif;
+  background-color: var(--bg-mint);
+  color: var(--dark-green);
+}
+
+/* Контейнер на всю высоту экрана */
+.hero-wrapper {
+  max-width: 1280px;
+  min-height: 100vh;
+  margin: 0 auto;
+  padding: 32px 48px;
+  display: flex;
+  flex-direction: column;
+}
+
+/* Шапка */
+.header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.logo {
+  font-size: 18px;
+  font-weight: 500;
+  color: var(--dark-green);
+  text-decoration: none;
+}
+
+.nav {
+  display: flex;
+  align-items: center;
+  gap: 32px;
+}
+
+.nav-link {
+  font-size: 14px;
+  color: var(--dark-green);
+  text-decoration: none;
+}
+
+.nav-link:hover {
+  text-decoration: underline;
+}
+
+/* Общий стиль для кнопок-пилюль */
+.btn {
+  display: inline-block;
+  background-color: var(--dark-green);
+  color: var(--text-light);
+  font-size: 14px;
+  font-weight: 500;
+  padding: 14px 24px;
+  border-radius: 999px; /* Максимальное скругление */
+  text-decoration: none;
+  transition: background-color 0.2s ease;
+}
+
+.btn:hover {
+  background-color: var(--dark-green-hover);
+}
+
+/* Основной контент */
+.hero {
+  flex: 1;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 40px;
+  padding-top: 40px;
+}
+
+.hero-content {
+  max-width: 580px;
+}
+
+.hero-title {
+  font-size: 64px;
+  font-weight: 400;
+  line-height: 1.08;
+  letter-spacing: -0.02em;
+  margin-bottom: 24px;
+}
+
+.hero-subtitle {
+  font-size: 16px;
+  line-height: 1.5;
+  margin-bottom: 36px;
+  max-width: 460px;
+}
+
+.hero-image {
+  flex: 1;
+  display: flex;
+  justify-content: flex-end;
+}
+
+.hero-image img {
+  max-width: 480px;
+  width: 100%;
+  height: auto;
+}
+
+/* Адаптация под мобильные устройства */
+@media (max-width: 900px) {
+  .hero-wrapper {
+    padding: 24px;
+  }
+
+  .hero {
+    flex-direction: column;
+    text-align: center;
+    justify-content: center;
+  }
+
+  .hero-title {
+    font-size: 42px;
+  }
+
+  .hero-subtitle {
+    margin-left: auto;
+    margin-right: auto;
+  }
+
+  .hero-image {
+    justify-content: center;
+    margin-top: 32px;
+  }
+}
